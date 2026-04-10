@@ -150,7 +150,7 @@ This section displays integrated results from all modules including clusters, pe
 ├── module2.py
 ├── module3.py
 ├── module4.py
-├── studytrackai.py
+├── app.py
 ├── students_with_clusters.csv
 ├── study_logs.csv
 ├── styles.css
